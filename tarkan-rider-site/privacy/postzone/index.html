@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- © 2026 Tarkan Rider. All rights reserved. Built from PostZone's store/privacy-policy.md. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PostZone Privacy Policy – Tarkan Rider</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../../">Tarkan Rider</a>
+    <nav><a href="../">Privacy</a><a href="../../support/">Support</a></nav>
+  </header>
+  <main>
+    <h1>PostZone Privacy Policy</h1>
+    <p><strong>PostZone – Time Zone Converter &amp; World Clock for Creators</strong>, by Tarkan Rider</p>
+    <p><strong>Effective date:</strong> December 6, 2026</p>
+    <p>PostZone is a browser extension. It shows the time in the time zones you choose, converts times between them, and can convert times written on websites you turn it on for. This policy explains what PostZone handles and what it doesn't.</p>
+    <h2>Summary</h2>
+    <ul>
+      <li>PostZone works entirely inside your browser. It makes no network requests, has no servers, and sends nothing to the developer or to anyone else.</li>
+      <li>It has no accounts, analytics, advertising or tracking.</li>
+      <li>It never asks for your location and doesn't read your computer's time zone.</li>
+      <li>What it saves stays in your browser on that computer, and is deleted when you remove the extension.</li>
+    </ul>
+    <h2>No location access</h2>
+    <p>PostZone has no location permission. It doesn't read your computer's time zone either. It starts with UTC as its home zone, plus New York, London and Los Angeles, and after that shows only the zones you choose.</p>
+    <p>The only setting it takes from your browser is whether your language usually uses a 12-hour or 24-hour clock, to choose the starting clock format.</p>
+    <h2>What PostZone saves on your computer</h2>
+    <p>PostZone saves these settings in the browser's local extension storage (<code>chrome.storage.local</code>). They are not synced to other devices and never leave your browser:</p>
+    <ul>
+      <li>your time zones and the names you give them;</li>
+      <li>the posting times you save;</li>
+      <li>display choices: 12-hour or 24-hour clock, which zone the toolbar icon shows, which zone unlabelled times on a page are read in, and whether hover-to-convert and the floating clock are on;</li>
+      <li>the websites you turn PostZone on for, as site addresses (for example <code>https://www.example.com/*</code>, or <code>https://*.example.com/*</code> if you also chose its subdomains), and whether you turned it on for every site;</li>
+      <li>where you moved the floating clock and whether you shrank it, saved for each website by that site address or, if you turned PostZone on for every site, by the site's host name (for example <code>www.example.com</code>), only for sites where you moved or shrank it.</li>
+    </ul>
+    <p>The popup also remembers whether you left its Settings section open, in the extension's own local storage.</p>
+    <h2>What PostZone reads, and only on your device</h2>
+    <p><strong>On websites you turn it on for</strong> (or on every site, if you choose that):</p>
+    <ul>
+      <li><strong>Page text:</strong> when you rest the mouse on the page, PostZone reads a short piece of text around the pointer (at most 80 characters on each side) to find a clock time, such as "9:30 AM" or "3 PM CET", and shows it in your zones. If that text is inside a <code>&lt;time&gt;</code> element, it also reads the element's <code>datetime</code> value to get the date.</li>
+      <li><strong>Mouse position:</strong> it uses the pointer's position on the page only to find the text under it and place its tooltip.</li>
+      <li><strong>On buffer.com:</strong> it reads the label of the control that Buffer marks as the time zone control (for example "Time zone: Los Angeles"), so times with no zone label are read in that channel's zone.</li>
+      <li><strong>Website address:</strong> it reads the page's address to tell whether it is turned on there, and to remember where you put the floating clock on that site.</li>
+    </ul>
+    <p>This happens on your device as you use the page. PostZone doesn't save, copy or send page text, mouse movements, browsing history, or anything you type or sign in with.</p>
+    <p><strong>When you open the popup:</strong> PostZone reads the address of the current tab (through the <code>activeTab</code> permission) to show whether it is on for that site and offer a one-click <strong>Turn on</strong>. It saves the site's address only if you turn it on.</p>
+    <p><strong>When you press the "convert the selected time" keyboard shortcut</strong> (Alt+Shift+Y unless you change it): on the current tab only, PostZone reads the text you selected, or the text of the field you are in, up to 240 characters, to find a time and show it in your zones. This works on any page, through the <code>activeTab</code> permission, without turning the site on. The text is not saved or sent.</p>
+    <p><strong>When you click a copy button:</strong> PostZone writes the converted times to your clipboard. It never reads your clipboard.</p>
+    <h2>What PostZone does not do</h2>
+    <ul>
+      <li>It makes no network requests and loads no remote code.</li>
+      <li>It does not access your location or read your computer's time zone.</li>
+      <li>It does not sell, rent or transfer any data to anyone.</li>
+      <li>It does not use data for advertising, analytics, profiling, credit or lending decisions, or anything other than its single purpose of showing and converting times.</li>
+      <li>No person, including the developer, can see your data.</li>
+    </ul>
+    <p>The use of information that PostZone handles adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements. That information is used only to provide PostZone's single purpose, showing and converting times, and is never transferred, sold, or used for any other purpose.</p>
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>Storage:</strong> saves your settings on your computer, as described above.</li>
+      <li><strong>Alarms:</strong> updates the time shown in the toolbar icon once a minute.</li>
+      <li><strong>Scripting:</strong> runs PostZone's own hover-to-convert and floating clock scripts on the websites you turn it on for, and its convert-the-selection script when you press the keyboard shortcut.</li>
+      <li><strong>Active tab:</strong> when you open the popup, reads the current tab's address so you can turn PostZone on for that site and check that it is running there; when you press the keyboard shortcut, lets PostZone read the selected text on that tab.</li>
+      <li><strong>Access to websites (optional):</strong> your browser asks you for it one site at a time when you turn PostZone on for a site (that exact site, or with its subdomains only if you choose that), or for all sites if you switch on <strong>Run on every site</strong>. PostZone asks for no website access when you install it. Removing a site gives the access back, and PostZone stops running there right away, including in tabs that are already open.</li>
+    </ul>
+    <h2>Keeping or deleting your data</h2>
+    <p>Your settings stay on your computer until you change them or remove PostZone. You can:</p>
+    <ul>
+      <li>remove a site, and its saved clock position, in <strong>Settings → Sites</strong>;</li>
+      <li>reset every saved clock position in <strong>Settings</strong>;</li>
+      <li>turn off website access in the popup or on your browser's extension page;</li>
+      <li>delete everything by removing PostZone from your browser.</li>
+    </ul>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted at this address with a new effective date.</p>
+    <h2>Contact</h2>
+    <p>Questions about privacy or support: Tarkan Rider, nomadtarkanbusiness@gmail.com</p>
+  </main>
+  <footer>© 2026 Tarkan Rider. This site uses no cookies, analytics or trackers.</footer>
+</body>
+</html>
